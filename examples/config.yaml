@@ -1,0 +1,19 @@
+# smart-file-organizer — example config
+# Copy to your project folder and pass with: sfo organize ~/Downloads (config auto-detected)
+#
+# All CLI flags map 1-to-1 with keys here.
+
+organize:
+  mode: type            # "type" or "date"
+  recursive: false
+  dry_run: false
+  date_format: "%Y/%m"  # only used when mode: date
+  use_exif: true
+
+rename:
+  pattern: "{year}-{month}-{day}_{name}"
+  use_exif: true
+  start_counter: 1
+  counter_pad: 3
+  recursive: false
+  dry_run: false

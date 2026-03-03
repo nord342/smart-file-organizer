@@ -1,0 +1,5 @@
+click>=8.0
+# Optional — install for EXIF photo date support
+# Pillow>=9.0
+# Optional — install for YAML config file support
+# pyyaml>=6.0
